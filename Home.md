@@ -10,6 +10,19 @@ features an extensive API and a wide range of out-of-the-box content.
 If you're a user or modpack developer, please refer to Modopedia's [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modopedia) or
 [Modrinth](https://modrinth.com/mod/modopedia) pages.
 
+### Prerequisites
+
+This documentation expects you to have passing knowledge of a few prerequisites before attempting to use the mod:
+
+* A decent text editor, for example Visual Studio Code. I highly advise against using something like Notepad as it won't have support for JSON syntax highlighting.
+* Knowledge of the basic structure of Minecraft's [Datapacks](https://minecraft.wiki/w/Data_pack) and [Resource Packs](https://minecraft.wiki/w/Resource_pack).
+* Knowledge of basic JSON syntax.
+
+<details>
+<summary>For mod developers</summary>
+* You'll need to be able to navigate the API yourself, this documentation outlines the basic installation process and features available, but all the details will be in the JavaDocs on the API classes.
+</details>
+
 ### Create your first Book
 
 After installing the mod, head over to [Creating a Book](https://github.com/Favouriteless/Modopedia/wiki/Creating-a-Book) to start working on your first book.
