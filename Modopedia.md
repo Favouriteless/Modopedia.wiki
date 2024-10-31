@@ -1,5 +1,3 @@
-# Modopedia
-
 Modopedia is a data-driven guidebook and in-game documentation mod for Minecraft available on Neoforge and Fabric. It 
 features an extensive API and a wide range of out-of-the-box content.
 
