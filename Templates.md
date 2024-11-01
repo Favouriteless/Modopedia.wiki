@@ -51,6 +51,23 @@ If the value of a component's variable begins with #, like `text` in the example
 ```
 The value of `text` on the text component here would be `"This gets passed through!"`.
 
+### Variable Types
+
+By default, variables only support primitives and a select few codecs provided by Minecraft. All of the supported types are listed below:
+
+* String
+* int
+* long
+* float
+* double
+* boolean
+* ResourceLocation (single, array or list)
+* CompoundTag (single, array or list)
+* ItemStack (single, array or list)
+* A Stream of any of the above. This will be an array in JSON.
+
+The API allows you to register new codecs as needed, just call `Variable#registerCodec` from your mod's initialiser.
+
 ### Nesting
 
 Templates fully support nesting, just put a template component inside your template.

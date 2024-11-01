@@ -21,5 +21,5 @@ public class MyTemplateProcessor implements TemplateProcessor {
 
 All you need to do now is register your Template Processor by calling `ModopediaApi#registerTemplateProcessor` during mod initialisation. To make a template use your new processor, you need to add a `processor` field to the template pointing at your processor's ID. For example, `"processor": "mymod:myprocessor"`.
 ```java
-ModopediaApi.get().registerTemplateProcessor(ResourceLocation.fromNamespaceAndPath("mymod", "myprocessor"), MyTemplateProcessor());
+ModopediaApi.get().registerTemplateProcessor(ResourceLocation.fromNamespaceAndPath("mymod", "myprocessor"), new MyTemplateProcessor());
 ```
