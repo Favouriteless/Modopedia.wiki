@@ -24,8 +24,8 @@ public class CommandFormatter implements TextFormatter {
     }
 
 }
-If you decide your formatting tag shouldn't do anything, call `StyleStack#pop` and exit the method.
 ```
+If you decide your formatting tag shouldn't do anything, call `StyleStack#pop` and exit the method.
 
 ## Step 2.) Registering your TextFormatter
 
