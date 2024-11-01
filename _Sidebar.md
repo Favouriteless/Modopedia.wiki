@@ -11,7 +11,7 @@
 <details>
 <summary>For Mod Developers</summary>
 
-* [Environment Setup]]
+* [[Environment Setup]]
   * [[Template Processors]]
   * [[Custom Page Components]]
   * [[Custom Text Formatting Tags]]

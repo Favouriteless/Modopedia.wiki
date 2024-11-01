@@ -16,7 +16,7 @@ TO BE WRITTEN.
 
 ## Creating a Template
 
-The only thing required to make a new template is a `template.json`. It should be located at `assets/<namespace>/modopedia_books/templates/<template_id>.json` where `namespace` is the ID of your mod or namespace of your modpack, and `emplate_id` is the ID of your template. Both of these need to follow Minecraft's [ResourceLocation rules](https://minecraft.wiki/w/Resource_location). Inside your template you should define a list containing it's components.
+The only thing required to make a new template is a `template.json`. It should be located at `assets/<namespace>/modopedia_books/templates/<template_id>.json` where `namespace` is the ID of your mod or namespace of your modpack, and `template_id` is the ID of your template. Both of these need to follow Minecraft's [ResourceLocation rules](https://minecraft.wiki/w/Resource_location). Inside your template you should define a list containing it's components.
 ```json
 {
   "components": [
