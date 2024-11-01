@@ -7,8 +7,9 @@ features an extensive API and a wide range of out-of-the-box content.
 
 ### Installation
 
-If you're a user or modpack developer, please refer to Modopedia's [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modopedia) or
-[Modrinth](https://modrinth.com/mod/modopedia) pages.
+If you're a user or modpack developer, please refer to Modopedia's [CurseForge](https://www.curseforge.com/minecraft/mc-mods/modopedia) or [Modrinth](https://modrinth.com/mod/modopedia) pages.
+
+For mod developers, go to [[Environment Setup]]
 
 ### Prerequisites
 

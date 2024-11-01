@@ -20,9 +20,6 @@ The landing text displayed on the category's page. Supports [[Text Formatting]].
 ### icon (ItemStack, optional)
 The ItemStack to use as the icon for this category. If one isn't specified, the category will render without an icon.
 
-### texture (ResourceLocation, optional)
-Entries within this category will use this texture as their default rather than the one specified in the `book.json`.
-
 ### entries (String Array, optional(but not really))
 An array of all Entries this category contains, referred to by their ID. This can be empty but then there's no point in having a category is there.
 
