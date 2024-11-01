@@ -1,0 +1,56 @@
+A template is a group of components which can be re-used from any book. For example, a template for an item showcase might contain a title text component, a body text component and an item component. Modopedia provides a list of built-in templates for common use cases, but you can also create your own using a single JSON file in your resource pack.
+
+## Using Templates
+
+Using a template is very similar to using a regular component; the only difference is that the `type` field in the component's JSON Object is replaced with a `template` field.
+```json
+{
+    "template": "modopedia:text_page",
+    "text": "Text, on a page!"
+}
+```
+
+## Built-in Templates
+
+TO BE WRITTEN.
+
+## Creating a Template
+
+The only thing required to make a new template is a `template.json`. It should be located at `assets/<namespace>/modopedia_books/templates/t<emplate_id>.json` where `namespace` is the ID of your mod or namespace of your modpack, and `emplate_id` is the ID of your template. Both of these need to follow Minecraft's [ResourceLocation rules](https://minecraft.wiki/w/Resource_location). Inside your template you should define a list containing it's components.
+```json
+{
+  "components": [
+    {
+      "type": "modopedia:text",
+      "x": 0,
+      "y": 0,
+      "text": "#passthrough"
+    },
+    {
+      "type": "modopedia:tooltip",
+      "x": 10,
+      "y": 0,
+      "width": 30,
+      "height": 9,
+      "tooltip": ["Example tooltip line 1", "Line 2"]
+    }
+  ]
+}
+```
+
+### Variable Passthrough
+
+If the value of a component's variable begins with #, like `text` in the example above, it will be read as a "passthrough variable". This means that the value of the variable will be grabbed from the template component using the template. For example, if you put the following in your Entry json:
+```json
+"components": [
+    {
+    "template": "modopedia:test_template",
+    "passthrough": "This gets passed through!"
+    }
+]
+```
+The value of `text` on the text component here would be `"This gets passed through!"`.
+
+### Nesting
+
+Templates fully support nesting, just put a template component inside your template.
