@@ -16,13 +16,16 @@ This will be displayed as "This text has **bold** inside it".
 * **$(/o)** - Stop obfuscated
 * **$(s)** - Strikethrough
 * **$(/s)** - Stop strikethrough
-* **$(c:mycolor)** - Text colour where `mycolor` is a hex colour code (e.g. `#FF0000`), a ChatFormatting name (e.g. `red`, `dark_red`) or a ChatFormatting ID (0-15)
+* **$(c:mycolour)** - Text colour where `mycolour` is a hex colour code (e.g. `#FF0000`), a ChatFormatting name (e.g. `dark_red`) or a ChatFormatting ID (0-15)
+* **$(/c)** - Revert back to default colour.
 * **$(l:https://...)** - Opens link when clicked
 * **$(clip:text)** - Copy `text` to clipboard when clicked
-* **$(cmd:/command)** - Run `command` as a command when clicked
+* **$(cmd:/command)** - Run `/command` as a command when clicked
 * **\$(/l) \$(/clip) $(/cmd)** - Stop current click event (link, clipboard or command)
 * **$(t:tooltip)** - Show `tooltip` as a tooltip when hovering
 * **$(/t)** - Stop current hover event (tooltip)
+* **$(f:\<font\>)** - Font, where font is a ResourceLocation
+* **$(/f)** - Revert back to default font
 * **$()** - Clear all formatting
 
 ## Example Formatted Paragraph

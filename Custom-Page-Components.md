@@ -28,8 +28,8 @@ public class TextPageComponent extends PageComponent {
     protected int lineHeight;
 
     @Override
-    public void init(Lookup lookup, Level level) {
-        super.init(lookup, level);
+    public void init(Book book, Lookup lookup, Level level) {
+        super.init(book, lookup, level);
         rawText = lookup.get("text").asString();
         width = lookup.getOrDefault("width", 100).asInt();
         lineHeight = lookup.getOrDefault("line_height", 9).asInt();
