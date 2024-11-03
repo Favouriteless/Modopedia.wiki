@@ -34,7 +34,7 @@ public class TextPageComponent extends PageComponent {
         width = lookup.getOrDefault("width", 100).asInt();
         lineHeight = lookup.getOrDefault("line_height", 9).asInt();
 
-        textChunks = TextParser.parse(rawText, width, lineHeight);
+        textChunks = TextParser.parse(rawText, width, lineHeight, Style.EMPTY.withFont(book.getFont()).withColor(book.getTextColour()));
     }
 
     ...
@@ -42,22 +42,23 @@ public class TextPageComponent extends PageComponent {
 
 ## Step 3.) Rendering and click handling
 
-The final step of creating your PageComponent class is to implement `render` and (if your component needs it), override `pageClicked`. The PoseStack in render is already transformed to the position of the PageComponent and the mouse positions provided are relative to the page.
+The final step of creating your PageComponent class is to (if your component needs it) implement `render` and/or some page event (e.g. mouse click) handlers. The PoseStack in render is already transformed to the position of the PageComponent and the mouse positions provided are relative to the page.
 
 ```java
     ...
 
     @Override
     public void render(GuiGraphics graphics, BookRenderContext context, int mouseX, int mouseY, float partialTicks) {
+        Font font = Minecraft.getInstance().font;
         for(TextChunk word : textChunks) {
-            word.render(graphics, context, Minecraft.getInstance().font, mouseX, mouseY);
+            word.render(graphics, font, mouseX, mouseY);
         }
     }
 
     @Override
-    public boolean pageClicked(BookRenderContext context, double mouseX, double mouseY, int button) {
+    public boolean mouseClicked(BookRenderContext context, double mouseX, double mouseY, int button) {
         for(TextChunk chunk : textChunks) {
-            if(chunk.pageClicked(context, mouseX, mouseY, button))
+            if(chunk.mouseClicked(context, mouseX, mouseY, button))
                 return true;
         }
         return false;
