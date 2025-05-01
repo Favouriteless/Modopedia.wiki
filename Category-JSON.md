@@ -18,7 +18,7 @@ Displays underneath the title on a category's page.
 The landing text displayed on the category's page. Supports [[Text Formatting]].
 
 ### icon (ItemStack, optional)
-The ItemStack to use as the icon for this category. If one isn't specified, the category will render without an icon.
+The ItemStack to use as the icon for this category. If one isn't specified, the category will default to a grass block.
 
 ### entries (String Array, optional(but not really))
 An array of all Entries this category contains, referred to by their ID. This can be empty but then there's no point in having a category is there.

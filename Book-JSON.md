@@ -51,6 +51,12 @@ The default colour for headers in this book as a hex string `"RRGGBB"` without t
 ### line_width (Integer, optional)
 The default line width for formatted text in this book. Defaults to 100.
 
+### category_list_type (ResourceLocation, optional)
+The display type for category lists in this book. BookTypes added by other developers may not decide to use this, but all relevant modopedia types do.
+
+* `modopedia:list` List of categories with their icon and title both shown.
+* `modopedia:grid` Icons are shown in a grid, titles are viewed by hovering an icon.
+
 ## Example Book JSON
 
 ```

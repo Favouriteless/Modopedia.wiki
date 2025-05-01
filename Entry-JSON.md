@@ -15,7 +15,7 @@ Displays as the entry's name.
 An array containing all page objects within this entry. The format of these is included below.
 
 ### icon (ItemStack, optional)
-The ItemStack to use as the icon for this entry. If one isn't specified, the entry will render without an icon.
+The ItemStack to use as the icon for this entry. If one isn't specified, the entry will default to a grass block.
 
 ## Page JSON Properties
 
