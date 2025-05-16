@@ -1,34 +1,34 @@
 An Entry is a collection of Pages you should use to give information about a specific topic. For example, the "Iron Ore" entry might contain pages about where to find Iron Ore and what it can be used for.
 
-## Resource Pack Location
+### Resource Pack Location
 
-All entries for a content set should be located at `BASE_LOCATION/entries/<entry_id>.json` where `entry_id` will be the ID the entry is referred to within this book. If you don't know what `BASE_LOCATION` is, refer to [[Creating a Book]]
+All entries for a content set should be located at `BASE_LOCATION/entries/<entry_id>.json` where `entry_id` will be the ID the entry is referred to within this book. If you don't know what `BASE_LOCATION` is, refer to [[Creating a Book]]. You may place entries into a subfolder, in which case their ID will include the subfolders, e.g `my_subfolder/my_entry`.
 
-## Entry JSON Properties
+### Entry JSON Schema
 
-The following properties are available in your `book.json`, those marked as mandatory are **required** for your book to be able to be loaded.
+The following properties are available in your `entry.json`.
 
-### title (String, mandatory)
-Displays as the entry's name.
+ID           | Type      | Required | Default  | Description                          
+------------ | --------- | -------- | -------- | --------------------------
+title        | String    | *Yes*    | -        | Title of the entry.
+icon         | ItemStack | *No*     | Grass    | The ItemStack to use as the icon for this entry.
+pages        | Object[]  | *Yes*    | -        | An array containing all page objects within this entry. See below for more details.
 
-### pages (Object Array, mandatory)
-An array containing all page objects within this entry. The format of these is included below.
+## Page JSON Schema
 
-### icon (ItemStack, optional)
-The ItemStack to use as the icon for this entry. If one isn't specified, the entry will default to a grass block.
+Pages are where your actual content gets placed. Each page is made of `PageComponent`s which display content for the user. Modopedia has a variety of [[Page Components]] but mod developers may wish to add their own.
 
-## Page JSON Properties
+Every field in a Page which isn't the components array will be read as a `Variable`. This may be useful for passing data into the components, but it mainly exists for [[Templates]], so you can read about what passthrough is there.
 
-All fields not specified here will be read as a "Variable", which can be used to pass into components. See [[Templates]] for more information.
-
-### components (Object Array, mandatory)
-An array of all `Page Components` on the page, every component has a `type` but all other properties in this will be different for each type of component. These can be found on their respective docs page.
+### The Components Array
+The only required field for a Page object is `components`. This will be an array containing various `PageComponent` objects, each of which will have a type and a number of fields determined by the component being used. These can be found here [[Page Components]].
 
 ## Example Entry JSON
 
 ```
 {
-  "title": "Test Entry",
+  "title": "Fishing",
+  "icon": { "id": "minecraft:fishing_rod", "count": 1 }
   "pages": [
     {
       "components": [
@@ -36,7 +36,7 @@ An array of all `Page Components` on the page, every component has a `type` but 
           "type": "modopedia:text",
           "x": 0,
           "y": 0,
-          "text": "This is a very cool $(c:gold)gold$() entry."
+          "text": "This is a very cool page about fishing."
         }
       ]
     }

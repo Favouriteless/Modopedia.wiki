@@ -6,8 +6,9 @@
 * [[Book JSON]]
 * [[Category JSON]]
 * [[Entry JSON]]
-* [[Templates]]
+* [[Page Components]]
 * [[Text Formatting]]
+* [[Templates]]
 <details>
 <summary>For Mod Developers</summary>
 

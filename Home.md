@@ -30,6 +30,18 @@ This documentation expects you to have passing knowledge of a few prerequisites 
 * You'll need to be able to navigate the API yourself, this documentation outlines the basic installation process and features available, but all the details will be in the JavaDocs on the API classes.
 </details>
 
+### Data Types
+
+Some components will use non-JSON data types with their own restrictions and rules such as FString or HString. These types are as follows:
+
+Type    | Description
+------- | --------------------------
+FString | Formattable String, this is a string which supports Modopedia's [[Text Formatting]] tags.
+HString | Hex String, a 6 digit hexadecimal number represented as a string, without a hash. e.g, "FF0000" is bright red.
+*[]     | Any data type followed by [] is an array of that type.
+
+If the default value of a field is marked as an asterisk *, check the description as it isn't as simple as just a value.
+
 ### Create your first Book
 
 After installing the mod, head over to [Creating a Book](https://github.com/Favouriteless/Modopedia/wiki/Creating-a-Book) to start working on your first book.

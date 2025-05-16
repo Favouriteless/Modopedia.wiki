@@ -44,8 +44,8 @@ If the value of a component's variable begins with #, like `text` in the example
 ```json
 "components": [
     {
-    "template": "modopedia:test_template",
-    "passthrough": "This gets passed through!"
+      "template": "modopedia:test_template",
+      "passthrough": "This gets passed through!"
     }
 ]
 ```
@@ -56,11 +56,11 @@ The value of `text` on the text component here would be `"This gets passed throu
 By default, variables only support primitives and a select few codecs provided by Minecraft. All of the supported types are listed below:
 
 * String
-* int
-* long
-* float
-* double
-* boolean
+* Integer
+* Long
+* Float
+* Double
+* Boolean
 * ResourceLocation (single, array or list)
 * CompoundTag (single, array or list)
 * ItemStack (single, array or list)

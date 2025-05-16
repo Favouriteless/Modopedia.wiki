@@ -18,7 +18,7 @@ public class TextPageComponent extends PageComponent {
 
 Next, override `init` and use it to grab the values you need from the `Lookup` provided to you. You'll want to cache every value you need here as the `Lookup` is only provided to you once. Make sure to call `super.init` if you want the position and page number to load correctly.
 
-Mandatory variables should use `Lookup#get` while optional fields should use `Lookup#getOrDefault` or `Lookup#has`. The keys used here are what your component JSONs will need to match.
+Mandatory fields should use `Lookup#get` while optional fields should use `Lookup#getOrDefault` or `Lookup#has`. The keys used here are what your component JSONs will need to match. If any exceptions are thrown, the component will get replaced with an error component on the page, so the user can see what happened.
 ```java
 public class TextPageComponent extends PageComponent {
 
@@ -30,11 +30,9 @@ public class TextPageComponent extends PageComponent {
     @Override
     public void init(Book book, Lookup lookup, Level level) {
         super.init(book, lookup, level);
-        rawText = lookup.get("text").asString();
-        width = lookup.getOrDefault("width", 100).asInt();
-        lineHeight = lookup.getOrDefault("line_height", 9).asInt();
-
-        textChunks = TextParser.parse(rawText, width, lineHeight, Style.EMPTY.withFont(book.getFont()).withColor(book.getTextColour()));
+        width = lookup.getOrDefault("width", book.getLineWidth()).asInt();
+        lineHeight = lookup.getOrDefault("line_height", Minecraft.getInstance().font.lineHeight).asInt();
+        textChunks = TextParser.parse(lookup.get("text").asString(), width, lineHeight, Style.EMPTY.withFont(book.getFont()).withColor(book.getTextColour()));
     }
 
     ...
@@ -49,9 +47,8 @@ The final step of creating your PageComponent class is to (if your component nee
 
     @Override
     public void render(GuiGraphics graphics, BookRenderContext context, int mouseX, int mouseY, float partialTicks) {
-        Font font = Minecraft.getInstance().font;
         for(TextChunk word : textChunks) {
-            word.render(graphics, font, mouseX, mouseY);
+            word.render(graphics, x, y, mouseX, mouseY);
         }
     }
 

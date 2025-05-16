@@ -12,7 +12,7 @@ The contents of every book can be broken down into two parts; Categories and Ent
 
 ### Localisation (Language)
 
-Modopedia supports having a different set of content for different languages. By default, books attempt to use the language selected by user, but will default to `en_us` (can be changed via book.json) if content for that language can't be found. The language for a set of content is defined by the language code used in it's folder, as mentioned above.
+Modopedia supports having a different set of content for different languages. By default, books attempt to use the language selected by user, but will default to `en_us` if content for that language can't be found. The language for a set of content is defined by the language code used in it's folder, as mentioned above.
 
 ### Entries
 
