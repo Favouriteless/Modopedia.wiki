@@ -8,11 +8,12 @@ All entries for a content set should be located at `BASE_LOCATION/entries/<entry
 
 The following properties are available in your `entry.json`.
 
-ID           | Type      | Required | Default  | Description                          
------------- | --------- | -------- | -------- | --------------------------
-title        | String    | *Yes*    | -        | Title of the entry.
-icon         | ItemStack | *No*     | Grass    | The ItemStack to use as the icon for this entry.
-pages        | Object[]  | *Yes*    | -        | An array containing all page objects within this entry. See below for more details.
+ID             | Type               | Required | Default     | Description                          
+-------------- | ------------------ | -------- | ----------- | --------------------------
+title          | String             | *Yes*    | -           | Title of the entry.
+icon           | ItemStack          | *No*     | Grass Block | The ItemStack to use as the icon for this entry.
+assigned_items | ResourceLocation[] | *No*     | -           | Item IDs associated with this entry. This will be used for the "Study" feature.
+pages          | Object[]           | *Yes*    | -           | An array containing all page objects within this entry. See below for more details.
 
 ## Page JSON Schema
 
