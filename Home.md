@@ -4,6 +4,7 @@
 <p align="center">
   <img src="https://img.shields.io/discord/925204287540322314?logo=Discord&logoColor=white&label=Discord&color=peru" alt="Discord Shields.io"/>
 </p>
+
 Modopedia is a data-driven guidebook and in-game documentation mod for Minecraft available on Neoforge and Fabric. It 
 features an extensive API and a wide range of out-of-the-box content.
 

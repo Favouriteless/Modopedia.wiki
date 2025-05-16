@@ -9,12 +9,12 @@
 * [[Page Components]]
 * [[Text Formatting]]
 * [[Templates]]
-<details>
-<summary>For Mod Developers</summary>
+* [[Book Textures]]
+* [[Book Types]]
 
+### For Mod Developers 
 * [[Environment Setup]]
 * [[Template Processors]]
 * [[Custom Page Components]]
 * [[Custom Text Formatting Tags]]
-
-</details>
+* [[Custom Book Types]]
