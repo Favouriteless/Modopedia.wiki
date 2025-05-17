@@ -50,3 +50,15 @@ ID         | Type     | Required   | Default  | Description
 tooltip    | String[] | *Yes*      | -        | The tooltip strings to be displayed. Each string is a new line.
 width      | Integer  | *Yes*      | -        | The width of the hover area.
 height     | Integer  | *Yes*      | -        | The height of the hover area.
+
+### Separator (`modopedia:separator`)
+Renders a separator on the page, which will be taken from the [[Book Textures]]. Separators have extra fields and the X position will be ignored, it will automatically center itself using the book's line width.
+
+### Item Gallery (`modopedia:item`)
+An item gallery will display an ItemStack on the page. If multiple ItemStacks are specified, they will be laid out in rows going horizontally. You can get a column by setting the row width to 1.
+
+ID      | Type        | Required   | Default | Description                          
+------- | ----------- | ---------- | ------- | --------------------------
+items   | ItemStack[] | *Yes*      | -       | The items to be displayed in the gallery.
+row_max | Integer     | *No*       | MAX     | The maximum number of items per row.
+padding | Integer     | *No*       | 16      | The padding between items in the gallery.

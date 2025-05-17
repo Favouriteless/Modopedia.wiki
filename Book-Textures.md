@@ -18,14 +18,15 @@ width          | Integer          | *Yes*    | -       | The width of the book o
 height         | Integer          | *Yes*    | -       | The height of the book on the texture.
 tex_width      | Integer          | *Yes*    | -       | The full width of the texture file.
 tex_height     | Integer          | *Yes*    | -       | The full height of the texture file.
-pages          | PageDetails[]*   | *Yes*    | -       | An array containing 1 or more PageDetails (see below).
+pages          | Rectangle[]*     | *Yes*    | -       | An array containing 1 or more Rectangles to be used as pages (see below).
 left_button    | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the left arrow button (see below).
 right_button   | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the right arrow button (see below).
 back_button    | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the back button (see below).
 refresh_button | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the refresh book button (see below).
+separator      | Rectangle*       | *Yes*    | -       | Rectangle with the location and size of the separator widget (see below).
 
-### PageDetails
-PageDetails is an object used to describe the location and size of a Page on a book's texture. You need at least one, but there are no restrictions on how many you can have. Feel free to make your textures as unique as you want!
+### Rectangle
+Rectangle is an object used to describe the location and size of a rectangle on a book's texture. You need at least one, but there are no restrictions on how many you can have. Feel free to make your textures as unique as you want!
 
 ID     | Type    | Required | Default | Description                          
 ------ | ------- | -------- | ------- | --------------------------
@@ -35,7 +36,7 @@ width  | Integer | *Yes*    | -       | The width of the page.
 height | Integer | *Yes*    | -       | The height of the page.
 
 ### WidgetDetails
-WidgetDetails is similar to PageDetails-- it's an object used to describe a widget on the texture and where it should be rendered on the Screen. There is a chance some custom BookTypes may not use these but the built-in ones all do and the codec requires them to be present.
+WidgetDetails is similar to Rectangle-- it's an object used to describe a widget on the texture and where it should be rendered on the Screen. There is a chance some custom BookTypes may not use these but the built-in ones all do and the codec requires them to be present.
 
 ID     | Type    | Required | Default | Description                          
 ------ | ------- | -------- | ------- | --------------------------
