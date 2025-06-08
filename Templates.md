@@ -53,7 +53,7 @@ The value of `text` on the text component here would be `"This gets passed throu
 
 ### Variable Types
 
-By default, variables only support primitives and a select few codecs provided by Minecraft. All of the supported types are listed below:
+By default, variables only support primitives and a select few codecs provided by Minecraft or Modopedia. All of the supported types are listed below:
 
 * String
 * Integer
@@ -61,6 +61,8 @@ By default, variables only support primitives and a select few codecs provided b
 * Float
 * Double
 * Boolean
+* Multiblock
+* StateMatcher
 * ResourceLocation (single, array or list)
 * CompoundTag (single, array or list)
 * ItemStack (single, array or list)

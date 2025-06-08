@@ -10,10 +10,10 @@ The following properties are available in your `entry.json`.
 
 ID             | Type               | Required | Default     | Description                          
 -------------- | ------------------ | -------- | ----------- | --------------------------
-title          | String             | *Yes*    | -           | Title of the entry.
-icon           | ItemStack          | *No*     | Grass Block | The ItemStack to use as the icon for this entry.
-assigned_items | ResourceLocation[] | *No*     | -           | Item IDs associated with this entry. This will be used for the "Study" feature.
-pages          | Object[]           | *Yes*    | -           | An array containing all page objects within this entry. See below for more details.
+title          | String             | &check;  | -           | Title of the entry.
+icon           | ItemStack          | &cross;  | Grass Block | ItemStack to use as the icon for this entry.
+assigned_items | ResourceLocation[] | &cross;  | -           | Item IDs associated with this entry. This will be used for the "Study" feature.
+pages          | Object[]           | &check;  | -           | Page objects within this entry. See below for more details.
 
 ## Page JSON Schema
 

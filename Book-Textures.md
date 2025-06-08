@@ -6,6 +6,13 @@ A `BookTexture` is not just a texture-- it is a JSON file containing information
 
 When using your BookTexture, the ID you should provide is `namespace:book_texture`.
 
+### Pages
+
+Every BookTexture contains Pages, which are the rectangles book's content gets displayed in. You need at least one page, but there are no limits to how many you can have and the built-in [[Book Types]] should format themselves to fit the number of pages your texture has.
+
+<p align="center">
+  <img src="images/book_textures/page_explanation.png" alt="Pages visualised"/>
+</p>
 
 ### JSON Schema
 
@@ -13,95 +20,63 @@ The following properties are available in your `booktexture.json`.
 
 ID             | Type             | Required | Default | Description                          
 -------------- | ---------------- | -------- | ------- | --------------------------
-texture        | ResourceLocation | *Yes*    | -       | The location of the texture to be used, with .png included.
-width          | Integer          | *Yes*    | -       | The width of the book on the texture.
-height         | Integer          | *Yes*    | -       | The height of the book on the texture.
-tex_width      | Integer          | *Yes*    | -       | The full width of the texture file.
-tex_height     | Integer          | *Yes*    | -       | The full height of the texture file.
-pages          | Rectangle[]*     | *Yes*    | -       | An array containing 1 or more Rectangles to be used as pages (see below).
-left_button    | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the left arrow button (see below).
-right_button   | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the right arrow button (see below).
-back_button    | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the back button (see below).
-refresh_button | WidgetDetails*   | *Yes*    | -       | WidgetDetails for the refresh book button (see below).
-separator      | Rectangle*       | *Yes*    | -       | Rectangle with the location and size of the separator widget (see below).
+texture        | ResourceLocation | &check;  | -       | Location of the texture to be used, with .png included.
+width          | Integer          | &check;  | -       | Width of the book on the texture.
+height         | Integer          | &check;  | -       | Height of the book on the texture.
+tex_width      | Integer          | &check;  | -       | Full width of the texture file.
+tex_height     | Integer          | &check;  | -       | Full height of the texture file.
+pages          | Rectangle[]      | &check;  | -       | Location and size of the texture's pages.
+title_backer   | FixedRectangle   | &check;  | -       | Location, size and placement of the title backer (e.g the ribbon on default textures).c
+left_button    | FixedRectangle   | &check;  | -       | Location, size and placement of the left button.
+right_button   | FixedRectangle   | &check;  | -       | Location, size and placement of the right button.
+back_button    | FixedRectangle   | &check;  | -       | Location, size and placement of the back button.
+refresh_button | FixedRectangle   | &check;  | -       | Location, size and placement of the refresh button.
+separator      | Rectangle        | &cross;  | -       | Location and size of the separator widget.
+item_frame     | Rectangle        | &cross;  | -       | Location and size of the item frame widget.
+small_frame    | Rectangle        | &cross;  | -       | Location and size of the small frame widget.
+large_frame    | Rectangle        | &cross;  | -       | Location and size of the large frame widget.
 
 ### Rectangle
-Rectangle is an object used to describe the location and size of a rectangle on a book's texture. You need at least one, but there are no restrictions on how many you can have. Feel free to make your textures as unique as you want!
+Rectangle is an object used to describe the location and size of a rectangle on a book's texture. Most notably, it's used for pages.
 
 ID     | Type    | Required | Default | Description                          
 ------ | ------- | -------- | ------- | --------------------------
-x      | Integer | *Yes*    | -       | The x location of the page.
-y      | Integer | *Yes*    | -       | The y location of the page.
-width  | Integer | *Yes*    | -       | The width of the page.
-height | Integer | *Yes*    | -       | The height of the page.
+u      | Integer | &check;  | -       | X location of the rectangle on the texture.
+v      | Integer | &check;  | -       | Y location of the rectangle on the texture.
+width  | Integer | &check;  | -       | Width of the rectangle.
+height | Integer | &check;  | -       | Height of the rectangle.
 
-### WidgetDetails
-WidgetDetails is similar to Rectangle-- it's an object used to describe a widget on the texture and where it should be rendered on the Screen. There is a chance some custom BookTypes may not use these but the built-in ones all do and the codec requires them to be present.
+### FixedRectangle
+FixedRectangle, similarly to Rectangle, defines the location and size of a rectangle on the texture, but it also defines an X and Y position it will be placed at. Most notably, it's used for fixed widgets like the navigation buttons.
 
 ID     | Type    | Required | Default | Description                          
 ------ | ------- | -------- | ------- | --------------------------
-x      | Integer | *Yes*    | -       | The x location the widget should be displayed at on the Screen.
-y      | Integer | *Yes*    | -       | The y location the widget should be displayed at on the Screen.
-width  | Integer | *Yes*    | -       | The width of the widget in pixels.
-height | Integer | *Yes*    | -       | The height of the widget in pixels.
-u      | Integer | *Yes*    | -       | The x location of the widget on the texture.
-v      | Integer | *Yes*    | -       | The y location of the widget on the texture.
+x      | Integer | &check;  | -       | X location the widget should be displayed at on the Screen.
+y      | Integer | &check;  | -       | Y location the widget should be displayed at on the Screen.
+u      | Integer | &check;  | -       | X location of the widget on the texture.
+v      | Integer | &check;  | -       | Y location of the widget on the texture.
+width  | Integer | &check;  | -       | Width of the widget in pixels.
+height | Integer | &check;  | -       | Height of the widget in pixels.
 
 ## Example BookTexture JSON
 Here's the default BookTexture provided by Modopedia as an example of how to write one of these JSON files.
 
 ```json
 {
-  "texture": "modopedia:textures/gui/book/default.png",
-  "width": 271,
-  "height": 180,
-  "tex_width": 512,
-  "tex_height": 512,
+  "texture": "modopedia:textures/gui/book/brown_brass.png",
+  "width": 290,
+  "height": 182,
+  "tex_width": 290,
+  "tex_height": 290,
   "pages": [
-    {
-      "x": 24,
-      "y": 15,
-      "width": 100,
-      "height": 148
-    },
-    {
-      "x": 147,
-      "y": 15,
-      "width": 100,
-      "height": 148
-    }
+    { "u": 33, "v": 16, "width": 100, "height": 150 },
+    { "u": 157, "v": 16, "width": 100, "height": 150 }
   ],
-  "left_button": {
-    "x": 0,
-    "y": 182,
-    "width": 18,
-    "height": 8,
-    "u": 0,
-    "v": 180
-  },
-  "right_button": {
-    "x": 253,
-    "y": 182,
-    "width": 18,
-    "height": 8,
-    "u": 19,
-    "v": 180
-  },
-  "back_button": {
-    "x": 126,
-    "y": 182,
-    "width": 18,
-    "height": 10,
-    "u": 54,
-    "v": 180
-  },
-  "refresh_button": {
-    "x": 0,
-    "y": 0,
-    "width": 16,
-    "height": 16,
-    "u": 38,
-    "v": 180
-  }
+  "title_backer": { "x": 0, "y": 12, "u": 0, "v": 213, "width": 140, "height": 35 },
+  "left_button": { "x": 0, "y": 183, "u": 0, "v": 183, "width": 18, "height": 10 },
+  "right_button": { "x": 272, "y": 183, "u": 19, "v": 183, "width": 18, "height": 10 },
+  "back_button": { "x": 136, "y": 183, "u": 54, "v": 183, "width": 18, "height": 11 },
+  "refresh_button": { "x": 26, "y": 159, "u": 38, "v": 183, "width": 15, "height": 14 },
+  "separator": { "u": 0, "v": 249, "width": 100, "height": 6 }
 }
 ```

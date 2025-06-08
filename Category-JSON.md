@@ -10,12 +10,12 @@ The following properties are available in your `category.json`.
 
 ID                    | Type      | Required | Default  | Description                          
 --------------------- | --------- | -------- | -------- | --------------------------
-title                 | String    | *Yes*    | -        | Title of the category.
-landing_text          | FString   | *No*     | -        | The landing text displayed on the category's page.
-icon                  | ItemStack | *No*     | Grass    | The ItemStack to use as the icon for this category.
-entries               | String[]  | *No*     | -        | An array of all Entries this category contains, referred to by their ID.
-children              | String[]  | *No*     | -        | An array of all subcategories this category contains, referred to by their ID.
-display_on_front_page | boolean   | *No*     | true     | If false, this category will not display on the landing screen of books.
+title                 | String    | &check;  | -        | Title of the category.
+landing_text          | FString   | &cross;  | -        | Landing text displayed on the category's page.
+icon                  | ItemStack | &cross;  | Grass    | ItemStack to use as the icon for this category.
+entries               | String[]  | &cross;  | -        | Entries this category contains, referred to by their ID.
+children              | String[]  | &cross;  | -        | Subcategories this category contains, referred to by their ID.
+display_on_front_page | boolean   | &cross;  | true     | If false, this category will not display on the landing screen of books.
 
 
 ## Example Category JSON

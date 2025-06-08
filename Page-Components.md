@@ -10,46 +10,47 @@ Modopedia has a couple fields which are used on every type of Page Component. Th
 
 ID       | Type    | Required | Default  | Description                          
 -------- | ------- | -------- | -------- | --------------------------
-x        | Integer | *No*     | 0        | The X position of the component on the page.
-y        | Integer | *No*     | 0        | The Y position of the component on the page.
+x        | Integer | &cross;  | 0        | X position of the component on the page.
+y        | Integer | &cross;  | 0        | Y position of the component on the page.
 
 ### Header (`modopedia:header`)
 A header is bolder text used to denote the start of a page or section of a page.
 
-ID        | Type        | Required   | Default  | Description                          
---------- | ----------- | ---------- | -------- | --------------------------
-text      | String      | *Yes*      | -        | Text to be displayed.
-centered  | boolean     | *No*       | true     | If true, header will center on page.
-colour    | HString     | *No*       | *        | Colour of header text. Defaults to book's header colour.
-bold      | boolean     | *No*       | false    | If true, header will be bold.
-underline | boolean     | *No*       | false    | If true, header will be underlined.
+ID        | Type        | Required | Default  | Description                          
+--------- | ----------- | -------- | -------- | --------------------------
+text      | String      | &check;  | -        | Text to be displayed.
+centered  | boolean     | &cross;  | true     | If true, header will center on page.
+colour    | HString     | &cross;  | *        | Colour of header text. Defaults to book's header colour.
+bold      | boolean     | &cross;  | false    | If true, header will be bold.
+underline | boolean     | &cross;  | false    | If true, header will be underlined.
 
 ### Text Box (`modopedia:text`)
 A text box allows you to display a body of formatted text on a page. This will likely be the component you use the most often.
 
-ID         | Type       | Required   | Default  | Description                          
----------- | ---------- | ---------- | -------- | --------------------------
-text       | FString    | *Yes*      | -        | Text to be displayed.
-width      | Integer    | *No*       | *        | The width at which lines of text will wrap. Defaults to the book's line width.
-lineHeight | String     | *No*       | 9        | The spacing between lines of text.
+ID         | Type       | Required | Default  | Description                          
+---------- | ---------- | -------- | -------- | --------------------------
+text       | FString    | &check;  | -        | Text to be displayed.
+width      | Integer    | &cross;  | *        | Width at which lines of text will wrap. Defaults to the book's line width.
+lineHeight | String     | &cross;  | 9        | Spacing between lines of text.
+justify    | String*    | &cross;  | left     | Margin text inside the box should be justified on. Can be `left`, `center` or `right`
 
 ### Image Gallery (`modopedia:image`)
 An image gallery will display an image from a resource pack on the page. If multiple images are specified, the gallery will include a small arrow button to change image.
 
-ID         | Type               | Required   | Default  | Description                          
----------- | ------------------ | ---------- | -------- | --------------------------
-images     | ResourceLocation[] | *Yes*      | -        | The images to be displayed.
-width      | Integer            | *No*       | 100      | The width of the images on the page.
-height     | Integer            | *No*       | 100      | The height of the images on the page.
+ID         | Type               | Required | Default  | Description                          
+---------- | ------------------ | -------- | -------- | --------------------------
+images     | ResourceLocation[] | &check;  | -        | Images to be displayed.
+width      | Integer            | &cross;  | 100      | Width of the images on the page.
+height     | Integer            | &cross;  | 100      | Height of the images on the page.
 
 ### Tooltip Area (`modopedia:tooltip`)
 Shows a text tooltip when the mouse is over a specified area. Can be used to add alt text to image galleries or for anything else you want.
 
-ID         | Type     | Required   | Default  | Description                          
----------- | -------- | ---------- | -------- | --------------------------
-tooltip    | String[] | *Yes*      | -        | The tooltip strings to be displayed. Each string is a new line.
-width      | Integer  | *Yes*      | -        | The width of the hover area.
-height     | Integer  | *Yes*      | -        | The height of the hover area.
+ID         | Type     | Required | Default | Description                          
+---------- | -------- | -------- | ------- | --------------------------
+tooltip    | String[] | &check;  | -       | Tooltip strings to be displayed. Each string is a new line.
+width      | Integer  | &check;  | -       | Width of the hover area.
+height     | Integer  | &check;  | -       | Height of the hover area.
 
 ### Separator (`modopedia:separator`)
 Renders a separator on the page, which will be taken from the [[Book Textures]]. Separators have extra fields and the X position will be ignored, it will automatically center itself using the book's line width.
@@ -57,8 +58,21 @@ Renders a separator on the page, which will be taken from the [[Book Textures]].
 ### Item Gallery (`modopedia:item`)
 An item gallery will display an ItemStack on the page. If multiple ItemStacks are specified, they will be laid out in rows going horizontally. You can get a column by setting the row width to 1.
 
-ID      | Type        | Required   | Default | Description                          
-------- | ----------- | ---------- | ------- | --------------------------
-items   | ItemStack[] | *Yes*      | -       | The items to be displayed in the gallery.
-row_max | Integer     | *No*       | MAX     | The maximum number of items per row.
-padding | Integer     | *No*       | 16      | The padding between items in the gallery.
+ID      | Type        | Required | Default | Description                          
+------- | ----------- | -------- | ------- | --------------------------
+items   | ItemStack[] | &check;  | -       | Items to be displayed in the gallery.
+row_max | Integer     | &cross;  | MAX     | Maximum number of items per row.
+padding | Integer     | &cross;  | 16      | Padding between items in the gallery.
+
+### Multiblock Display (`modopedia:multiblock`)
+Renders a multiblock on the page. **Must have either `multiblock_id` or `multiblock`, if both are present the ID will be prioritised.**
+
+ID            | Type             | Required | Default | Description                          
+------------- | ---------------- | -------- | ------- | --------------------------
+multiblock_id | ResourceLocation | *        | -       | The ID of the multiblock to be rendered.
+multiblock    | Multiblock       | *        | -       | The multiblock to be rendered.
+width         | Integer          | &cross;  | 100     | The width of the viewing window.
+height        | Integer          | &cross;  | 100     | The height of the viewing window.
+offsetX       | Float            | &cross;  | 0       | X viewing offset of the multiblock.
+offsetY       | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
+offsetZ       | Float            | &cross;  | 0       | Z viewing offset of the multiblock.

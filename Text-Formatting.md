@@ -37,5 +37,5 @@ $(c:#32A852)Testing text with $(b)$(u)bold$(/b) and$(c:red) red $(i)italic$() te
 ```
 ### In-game
 
-![Formatting Example](./images/text_formatting_example.png)
+![Formatting Example](images/text_formatting_example.png)
 

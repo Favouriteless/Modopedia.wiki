@@ -11,24 +11,26 @@ The following properties are available in your `book.json`
 
 ID                 | Type             | Required | Default                                   | Description                          
 ------------------ | ---------------- | -------- | ----------------------------------------- | --------------------------
-title              | String           | *Yes*    | -                                         | Title of the book, supports translation keys.
-subtitle           | String           | *No*     | -                                         | Subtitle of the book, supports translation keys.
-type               | ResourceLocation | *No*     | `modopedia:classic`                       | The type of book this is, this is further explained in [[Book Types]].
-landing_text       | FString          | *No*     | -                                         | The landing text displayed on the book's front page.
-texture            | ResourceLocation | *No*     | `modopedia:default`                       | The GUI texture for this book. This is explained further in [[Book Textures]]
-model              | ResourceLocation | *No*     | `modopedia:item/book_default`             | The item model for this book.
-font               | ResourceLocation | *No*     | `modopedia:default`                       | The default font for all formatted text in this book. Other options include `minecraft:default` and `minecraft:uniform`.
-text_colour        | HString          | *No*     | "000000"                                  | The default colour for formatted text in this book.
-header_colour      | HString          | *No*     | "000000"                                  | The default colour for headers in this book.
-line_width         | Integer          | *No*     | 100                                       | The default line width for formatted text in this book.
-category_list_type | ResourceLocation | *No*     | `modopedia:list`                          | The default line width for formatted text in this book.
+title              | String           | &check;  | -                                         | Title of the book, supports translation keys.
+subtitle           | String           | &cross;  | -                                         | Subtitle of the book, supports translation keys.
+type               | ResourceLocation | &cross;  | `modopedia:classic`                       | Type of book, this is further explained in [[Book Types]].
+landing_text       | FString          | &cross;  | -                                         | Landing text displayed on the book's front page.
+texture            | ResourceLocation | &cross;  | `modopedia:default`                       | GUI texture for this book. This is explained further in [[Book Textures]]
+model              | ResourceLocation | &cross;  | `modopedia:item/book_default`             | Item model for this book.
+font               | ResourceLocation | &cross;  | `modopedia:default`                       | Default font for all formatted text in this book. Other options include `minecraft:default` and `minecraft:uniform`.
+text_colour        | HString          | &cross;  | "000000"                                  | Default colour for formatted text in this book.
+header_colour      | HString          | &cross;  | "000000"                                  | Default colour for headers in this book.
+line_width         | Integer          | &cross;  | 100                                       | Default line width for formatted text in this book.
+category_list_type | ResourceLocation | &cross;  | `modopedia:list`                          | Default line width for formatted text in this book.
 
 ## Example Book JSON
 
 ```
 {
-  "title": "Test Book",
-  "subtitle": "Test Subtitle",
-  "landing_text": "$(b)Landing Text"
+  "title": "Example Book",
+  "subtitle": "Example Subtitle",
+  "landing_text": "$(b)Landing Text$() example!"
+  "type": "modopedia:pamphlet",
+  "texture": "mymod:custom_texture"
 }
 ```
