@@ -35,6 +35,7 @@ separator      | Rectangle        | &cross;  | -       | Location and size of th
 item_frame     | Rectangle        | &cross;  | -       | Location and size of the item frame widget.
 small_frame    | Rectangle        | &cross;  | -       | Location and size of the small frame widget.
 large_frame    | Rectangle        | &cross;  | -       | Location and size of the large frame widget.
+crafting_frame | Rectangle        | &cross;  | -       | Location and size of the crafting frame widget.
 
 ### Rectangle
 Rectangle is an object used to describe the location and size of a rectangle on a book's texture. Most notably, it's used for pages.
