@@ -26,16 +26,16 @@ height         | Integer          | &check;  | -       | Height of the book on t
 tex_width      | Integer          | &check;  | -       | Full width of the texture file.
 tex_height     | Integer          | &check;  | -       | Full height of the texture file.
 pages          | Rectangle[]      | &check;  | -       | Location and size of the texture's pages.
-title_backer   | FixedRectangle   | &check;  | -       | Location, size and placement of the title backer (e.g the ribbon on default textures).c
+title_backer   | FixedRectangle   | &check;  | -       | Location, size and placement of the title backer (e.g the ribbon on default textures).
 left_button    | FixedRectangle   | &check;  | -       | Location, size and placement of the left button.
 right_button   | FixedRectangle   | &check;  | -       | Location, size and placement of the right button.
 back_button    | FixedRectangle   | &check;  | -       | Location, size and placement of the back button.
 refresh_button | FixedRectangle   | &check;  | -       | Location, size and placement of the refresh button.
 separator      | Rectangle        | &cross;  | -       | Location and size of the separator widget.
-item_frame     | Rectangle        | &cross;  | -       | Location and size of the item frame widget.
-small_frame    | Rectangle        | &cross;  | -       | Location and size of the small frame widget.
 large_frame    | Rectangle        | &cross;  | -       | Location and size of the large frame widget.
-crafting_frame | Rectangle        | &cross;  | -       | Location and size of the crafting frame widget.
+medium_frame   | Rectangle        | &cross;  | -       | Location and size of the medium frame widget.
+small_frame    | Rectangle        | &cross;  | -       | Location and size of the small frame widget (usually used to frame items)
+crafting_frame | Rectangle        | &cross;  | -       | Location and size of the crafting grid widget.
 
 ### Rectangle
 Rectangle is an object used to describe the location and size of a rectangle on a book's texture. Most notably, it's used for pages.

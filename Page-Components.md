@@ -19,20 +19,20 @@ A header is bolder text used to denote the start of a page or section of a page.
 ID        | Type        | Required | Default  | Description                          
 --------- | ----------- | -------- | -------- | --------------------------
 text      | String      | &check;  | -        | Text to be displayed.
-centered  | boolean     | &cross;  | true     | If true, header will center on page.
+centered  | Boolean     | &cross;  | true     | If true, header will center on page.
 colour    | HString     | &cross;  | *        | Colour of header text. Defaults to book's header colour.
-bold      | boolean     | &cross;  | false    | If true, header will be bold.
-underline | boolean     | &cross;  | false    | If true, header will be underlined.
+bold      | Boolean     | &cross;  | false    | If true, header will be bold.
+underline | Boolean     | &cross;  | false    | If true, header will be underlined.
 
 ### Text Box (`modopedia:text`)
 A text box allows you to display a body of formatted text on a page. This will likely be the component you use the most often.
 
-ID         | Type       | Required | Default  | Description                          
----------- | ---------- | -------- | -------- | --------------------------
-text       | FString    | &check;  | -        | Text to be displayed.
-width      | Integer    | &cross;  | *        | Width at which lines of text will wrap. Defaults to the book's line width.
-lineHeight | String     | &cross;  | 9        | Spacing between lines of text.
-justify    | String*    | &cross;  | left     | Margin text inside the box should be justified on. Can be `left`, `center` or `right`
+ID          | Type       | Required | Default  | Description                          
+----------- | ---------- | -------- | -------- | --------------------------
+text        | FString    | &check;  | -        | Text to be displayed.
+width       | Integer    | &cross;  | *        | Width at which lines of text will wrap. Defaults to the book's line width.
+line_height | String     | &cross;  | 9        | Spacing between lines of text.
+justify     | String*    | &cross;  | left     | Margin text inside the box should be justified on. Can be `left`, `center` or `right`
 
 ### Image Gallery (`modopedia:image`)
 An image gallery will display an image from a resource pack on the page. If multiple images are specified, the gallery will include a small arrow button to change image.
@@ -58,11 +58,11 @@ Renders a separator on the page, which will be taken from the [[Book Textures]].
 ### Item Gallery (`modopedia:item`)
 An item gallery will display an ItemStack on the page. If multiple ItemStacks are specified, they will be laid out in rows going horizontally. You can get a column by setting the row width to 1.
 
-ID      | Type        | Required | Default | Description                          
-------- | ----------- | -------- | ------- | --------------------------
-items   | ItemStack[] | &check;  | -       | Items to be displayed in the gallery.
-row_max | Integer     | &cross;  | MAX     | Maximum number of items per row.
-padding | Integer     | &cross;  | 16      | Padding between items in the gallery.
+ID      | Type          | Required | Default | Description                          
+------- | ------------- | -------- | ------- | --------------------------
+items   | ItemStack[][] | &check;  | -       | Items to be displayed in the gallery.
+row_max | Integer       | &cross;  | MAX     | Maximum number of items per row.
+padding | Integer       | &cross;  | 16      | Padding between items in the gallery.
 
 ### Multiblock Display (`modopedia:multiblock`)
 Renders a multiblock on the page. **Must have either `multiblock_id` or `multiblock`, if both are present the ID will be prioritised.**
@@ -73,6 +73,18 @@ multiblock_id | ResourceLocation | *        | -       | The ID of the multiblock
 multiblock    | Multiblock       | *        | -       | The multiblock to be rendered.
 width         | Integer          | &cross;  | 100     | The width of the viewing window.
 height        | Integer          | &cross;  | 100     | The height of the viewing window.
-offsetX       | Float            | &cross;  | 0       | X viewing offset of the multiblock.
-offsetY       | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
-offsetZ       | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
+offset_x      | Float            | &cross;  | 0       | X viewing offset of the multiblock.
+offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
+offset_z      | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
+
+### Large Frame (`modopedia:large_frame`)
+Renders a large frame on the page. This is taken from the [[Book Textures]].
+
+### Medium Frame (`modopedia:medium_frame`)
+Renders a large frame on the page. This is taken from the [[Book Textures]].
+
+### Small Frame (`modopedia:small_frame`)
+Renders a large frame on the page. This is taken from the [[Book Textures]].
+
+### Crafting Frame (`modopedia:crafting_frame`)
+Renders a crafting grid on the page. This is taken from the [[Book Textures]].

@@ -12,7 +12,7 @@ Using a template is very similar to using a regular component; the only differen
 
 ## Built-in Templates
 
-TO BE WRITTEN.
+Modopedia provides a variety of built-in templates for common things, but you're still expected to use these to create your own to aid writing your books. The JSON schema of all available templates and what they look like can be found in [[Built in Templates]].
 
 ## Creating a Template
 

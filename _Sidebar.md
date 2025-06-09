@@ -9,6 +9,7 @@
 * [[Page Components]]
 * [[Text Formatting]]
 * [[Templates]]
+  * [[Built in Templates]]
 * [[Book Textures]]
 * [[Book Types]]
 
