@@ -7,7 +7,7 @@ TemplateProcessor is a functional interface, you could just pass a lambda or met
 public class MyTemplateProcessor implements TemplateProcessor {
 
     @Override
-    public void init(MutableLookup lookup, Level level) {
+    public void init(Book book, MutableLookup lookup, Level level) {
         String input = lookup.get("input_string").asString();
 
         if(input.equals("a"))

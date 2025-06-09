@@ -88,3 +88,6 @@ Renders a large frame on the page. This is taken from the [[Book Textures]].
 
 ### Crafting Frame (`modopedia:crafting_frame`)
 Renders a crafting grid on the page. This is taken from the [[Book Textures]].
+
+### Crafting Frame (`modopedia:crafting_arrow`)
+Renders a crafting arrow on the page. This is taken from the [[Book Textures]].

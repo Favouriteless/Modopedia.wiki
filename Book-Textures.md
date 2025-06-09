@@ -8,7 +8,7 @@ When using your BookTexture, the ID you should provide is `namespace:book_textur
 
 ### Pages
 
-Every BookTexture contains Pages, which are the rectangles book's content gets displayed in. You need at least one page, but there are no limits to how many you can have and the built-in [[Book Types]] should format themselves to fit the number of pages your texture has.
+Every BookTexture contains Pages, which are the rectangles a book's content gets displayed in. You need at least one page, but there are no limits to how many you can have and the built-in [[Book Types]] should format themselves to fit the number of pages your texture has.
 
 <p align="center">
   <img src="images/book_textures/page_explanation.png" alt="Pages visualised"/>
@@ -31,11 +31,21 @@ left_button    | FixedRectangle   | &check;  | -       | Location, size and plac
 right_button   | FixedRectangle   | &check;  | -       | Location, size and placement of the right button.
 back_button    | FixedRectangle   | &check;  | -       | Location, size and placement of the back button.
 refresh_button | FixedRectangle   | &check;  | -       | Location, size and placement of the refresh button.
-separator      | Rectangle        | &cross;  | -       | Location and size of the separator widget.
-large_frame    | Rectangle        | &cross;  | -       | Location and size of the large frame widget.
-medium_frame   | Rectangle        | &cross;  | -       | Location and size of the medium frame widget.
-small_frame    | Rectangle        | &cross;  | -       | Location and size of the small frame widget (usually used to frame items)
-crafting_frame | Rectangle        | &cross;  | -       | Location and size of the crafting grid widget.
+widgets        | Rectangle[]      | &cross;  | -       | Location, size and placement of all dynamic widgets (e.g separator, frames, etc)
+
+### Widgets
+The base texture contains a number of widgets used for the built-in components and templates. While recommended, these are not strictly necessary. You can omit them from the texture if your book doesn't contain those elements. Some of the templates will attempt to work around it (e.g by removing the separator from a text page), while others will error (e.g a shaped recipe template with no crafting grid). These are the widgets:
+
+ID             | Description
+-------------- | ---------------------------------
+separator      | Separator used for the `modopedia:separator` PageComponent.
+large_frame    | Frame used for the `modopedia:large_frame` PageComponent.
+medium_frame   | Frame used for the `modopedia:medium_frame` PageComponent.
+small_frame    | Frame used for the `modopedia:small_frame` PageComponent.
+crafting_frame | Grid used for the `modopedia:crafting_frame` PageComponent.
+crafting_arrow | Arrow used for the `modopedia:crafting_arrow` PageComponent.
+
+
 
 ### Rectangle
 Rectangle is an object used to describe the location and size of a rectangle on a book's texture. Most notably, it's used for pages.
@@ -64,11 +74,11 @@ Here's the default BookTexture provided by Modopedia as an example of how to wri
 
 ```json
 {
-  "texture": "modopedia:textures/gui/book/brown_brass.png",
+  "texture": "modopedia:textures/gui/books/brown_brass.png",
   "width": 290,
   "height": 182,
   "tex_width": 290,
-  "tex_height": 290,
+  "tex_height": 310,
   "pages": [
     { "u": 33, "v": 16, "width": 100, "height": 150 },
     { "u": 157, "v": 16, "width": 100, "height": 150 }
@@ -78,6 +88,13 @@ Here's the default BookTexture provided by Modopedia as an example of how to wri
   "right_button": { "x": 272, "y": 183, "u": 19, "v": 183, "width": 18, "height": 10 },
   "back_button": { "x": 136, "y": 183, "u": 54, "v": 183, "width": 18, "height": 11 },
   "refresh_button": { "x": 26, "y": 159, "u": 38, "v": 183, "width": 15, "height": 14 },
-  "separator": { "u": 0, "v": 249, "width": 100, "height": 6 }
+  "widgets": {
+    "separator": { "u": 0, "v": 249, "width": 100, "height": 6 },
+    "small_frame": { "u": 54, "v": 255, "width": 20, "height": 20 },
+    "medium_frame": { "u": 0, "v": 255, "width": 54, "height": 54 },
+    "large_frame": { "u": 140, "v": 182, "width": 104, "height": 104 },
+    "crafting_frame": { "u": 74, "v": 255, "width": 54, "height": 54 },
+    "crafting_arrow": { "u": 73, "v": 183, "width": 16, "height": 13 }
+  }
 }
 ```
