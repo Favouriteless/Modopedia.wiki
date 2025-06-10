@@ -69,13 +69,24 @@ Renders a multiblock on the page. **Must have either `multiblock_id` or `multibl
 
 ID            | Type             | Required | Default | Description                          
 ------------- | ---------------- | -------- | ------- | --------------------------
-multiblock_id | ResourceLocation | *        | -       | The ID of the multiblock to be rendered.
-multiblock    | Multiblock       | *        | -       | The multiblock to be rendered.
-width         | Integer          | &cross;  | 100     | The width of the viewing window.
-height        | Integer          | &cross;  | 100     | The height of the viewing window.
+multiblock_id | ResourceLocation | *        | -       | ID of the multiblock to be rendered.
+multiblock    | Multiblock       | *        | -       | Multiblock to be rendered.
+width         | Integer          | &cross;  | 100     | Width of the viewing window.
+height        | Integer          | &cross;  | 100     | Height of the viewing window.
 offset_x      | Float            | &cross;  | 0       | X viewing offset of the multiblock.
 offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
 offset_z      | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
+
+### Entity Display (`modopedia:entity`)
+Renders an entity on the page.
+
+ID       | Type             | Required | Default | Description                          
+-------- | ---------------- | -------- | ------- | --------------------------
+entity   | ResourceLocation | &check;  | -       | ID of the entity to be rendered.
+tag      | CompoundTag      | &cross;  | -       | NBT data to be applied to the entity.
+width    | Integer          | &cross;  | 100     | Width of the viewing window.
+height   | Integer          | &cross;  | 100     | Height of the viewing window.
+offset_y | Float            | &cross;  | 0       | Y viewing offset of the entity.
 
 ### Large Frame (`modopedia:large_frame`)
 Renders a large frame on the page. This is taken from the [[Book Textures]].
@@ -86,8 +97,11 @@ Renders a large frame on the page. This is taken from the [[Book Textures]].
 ### Small Frame (`modopedia:small_frame`)
 Renders a large frame on the page. This is taken from the [[Book Textures]].
 
-### Crafting Frame (`modopedia:crafting_frame`)
+### Crafting Frame (`modopedia:crafting_grid`)
 Renders a crafting grid on the page. This is taken from the [[Book Textures]].
 
 ### Crafting Frame (`modopedia:crafting_arrow`)
 Renders a crafting arrow on the page. This is taken from the [[Book Textures]].
+
+### Crafting Frame (`modopedia:crafting_flame`)
+Renders a crafting flame on the page. This is taken from the [[Book Textures]].

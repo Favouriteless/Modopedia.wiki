@@ -42,8 +42,9 @@ separator      | Separator used for the `modopedia:separator` PageComponent.
 large_frame    | Frame used for the `modopedia:large_frame` PageComponent.
 medium_frame   | Frame used for the `modopedia:medium_frame` PageComponent.
 small_frame    | Frame used for the `modopedia:small_frame` PageComponent.
-crafting_frame | Grid used for the `modopedia:crafting_frame` PageComponent.
+crafting_grid | Grid used for the `modopedia:crafting_grid` PageComponent.
 crafting_arrow | Arrow used for the `modopedia:crafting_arrow` PageComponent.
+crafting_flame | Flame used for the `modopedia:crafting_flame` PageComponent.
 
 
 

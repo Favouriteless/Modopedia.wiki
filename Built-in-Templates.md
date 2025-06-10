@@ -126,3 +126,49 @@ Contains the inputs and outputs of a shapeless crafting recipe. All frames shoul
 ID     | Type             | Required | Default | Description                          
 ------ | ---------------- | -------- | ------- | --------------------------
 recipe | ResourceLocation | &check;  | -       | The ID of the recipe to be displayed.
+
+## Smelting, Blasting and Smoking Recipes (`modopedia:smelting_recipe`, `modopedia:blasting_recipe`, `modopedia:smoking_recipe`)
+
+Contains the inputs and outputs of a cooking recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it. Each of these three templates are interchangable, the only difference is the translation key used for the hover text.
+
+<p align="center">
+  <img src="images/templates/cooking_recipe.png" alt="Cooking recipe templates"/>
+</p>
+
+### JSON Schema
+
+ID     | Type             | Required | Default | Description                          
+------ | ---------------- | -------- | ------- | --------------------------
+recipe | ResourceLocation | &check;  | -       | The ID of the recipe to be displayed.
+
+## Medium Framed Entity (`modopedia:medium_framed_entity`)
+
+Contains an entity display inside a medium frame. The frame will automatically adjust it's position so a 50x50 entity display is centered.
+
+<p align="center">
+  <img src="images/templates/medium_framed_entity.png" alt="Medium framed entity template"/>
+</p>
+
+### JSON Schema
+
+ID       | Type             | Required | Default | Description                          
+-------- | ---------------- | -------- | ------- | --------------------------
+entity   | ResourceLocation | &check;  | -       | ID of the entity to be rendered.
+tag      | CompoundTag      | &cross;  | -       | NBT data to be applied to the entity.
+offset_y | Float            | &cross;  | 0       | Y viewing offset of the entity.
+
+## Large Framed Entity (`modopedia:large_framed_entity`)
+
+Contains an entity display inside a large frame. The frame will automatically adjust it's position so a 100x100 entity display is centered.
+
+<p align="center">
+  <img src="images/templates/large_framed_entity.png" alt="Large framed entity template"/>
+</p>
+
+### JSON Schema
+
+ID       | Type             | Required | Default | Description                          
+-------- | ---------------- | -------- | ------- | --------------------------
+entity   | ResourceLocation | &check;  | -       | ID of the entity to be rendered.
+tag      | CompoundTag      | &cross;  | -       | NBT data to be applied to the entity.
+offset_y | Float            | &cross;  | 0       | Y viewing offset of the entity.
