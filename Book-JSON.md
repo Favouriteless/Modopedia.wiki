@@ -21,7 +21,6 @@ font               | ResourceLocation | &cross;  | `modopedia:default`          
 text_colour        | HString          | &cross;  | "000000"                                  | Default colour for formatted text in this book.
 header_colour      | HString          | &cross;  | "000000"                                  | Default colour for headers in this book.
 line_width         | Integer          | &cross;  | 100                                       | Default line width for formatted text in this book.
-category_list_type | ResourceLocation | &cross;  | `modopedia:list`                          | Default line width for formatted text in this book.
 creative_tab       | ResourceLocation | &cross;  | -                                         | Creative tab this book should be added to.
 
 ## Example Book JSON
