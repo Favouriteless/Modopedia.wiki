@@ -1,4 +1,4 @@
-Modopedia has it's own simplified version of markdown used for text formatting, fields which support this will be marked as `formattable` in the documentation. Text formatting works by supplying "Formatting Tags" which change the style of text. For example:
+Modopedia has it's own simplified version of markdown used for text formatting, fields which support this will be marked as `FString` in the documentation. Text formatting works by supplying "Formatting Tags" which change the style of text. For example:
 ```
 This text has ($b)bold$(/b) inside it
 ```
