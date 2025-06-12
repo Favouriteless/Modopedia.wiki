@@ -75,7 +75,8 @@ width         | Integer          | &cross;  | 100     | Width of the viewing win
 height        | Integer          | &cross;  | 100     | Height of the viewing window.
 offset_x      | Float            | &cross;  | 0       | X viewing offset of the multiblock.
 offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
-offset_z      | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
+scale         | Float            | &cross;  | 0       | Scale of the multiblock.
+no_offsets    | Boolean          | &cross;  | false   | If true, blocks with an offset function (like flowers) will not be offset.
 
 ### Entity Display (`modopedia:entity`)
 Renders an entity on the page.
