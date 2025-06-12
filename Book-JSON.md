@@ -16,12 +16,13 @@ subtitle           | String           | &cross;  | -                            
 type               | ResourceLocation | &cross;  | `modopedia:classic`                       | Type of book, this is further explained in [[Book Types]].
 landing_text       | FString          | &cross;  | -                                         | Landing text displayed on the book's front page.
 texture            | ResourceLocation | &cross;  | `modopedia:default`                       | GUI texture for this book. This is explained further in [[Book Textures]]
-model              | ResourceLocation | &cross;  | `modopedia:item/book_default`             | Item model for this book.
+model              | ResourceLocation | &cross;  | `modopedia:item/book_default`             | Item model for this book. **These models must be placed in `models/item/modopedia_books` for Modopedia to load them for you.
 font               | ResourceLocation | &cross;  | `modopedia:default`                       | Default font for all formatted text in this book. Other options include `minecraft:default` and `minecraft:uniform`.
 text_colour        | HString          | &cross;  | "000000"                                  | Default colour for formatted text in this book.
 header_colour      | HString          | &cross;  | "000000"                                  | Default colour for headers in this book.
 line_width         | Integer          | &cross;  | 100                                       | Default line width for formatted text in this book.
 category_list_type | ResourceLocation | &cross;  | `modopedia:list`                          | Default line width for formatted text in this book.
+creative_tab       | ResourceLocation | &cross;  | -                                         | Creative tab this book should be added to.
 
 ## Example Book JSON
 
