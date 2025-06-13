@@ -23,7 +23,7 @@ display_on_front_page | boolean   | &cross;  | true     | If false, this categor
 ```json
 {
   "title": "Test Category",
-  "icon": { "id": "minecraft:diamond", "count": 1 },
+  "icon": { "id": "minecraft:diamond" },
   "landing_text": "This is a $(u)test$(/u) description for a category.",
   "entries": [
     "test_entry"

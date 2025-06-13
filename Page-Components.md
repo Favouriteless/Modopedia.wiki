@@ -77,6 +77,7 @@ offset_x      | Float            | &cross;  | 0       | X viewing offset of the 
 offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
 scale         | Float            | &cross;  | 0       | Scale of the multiblock.
 no_offsets    | Boolean          | &cross;  | false   | If true, blocks with an offset function (like flowers) will not be offset.
+view_angle    | Float            | &cross;  | 30      | X axis angle the multiblock will be viewed at. Default is isometric.
 
 ### Entity Display (`modopedia:entity`)
 Renders an entity on the page.

@@ -29,7 +29,7 @@ If you decide your formatting tag shouldn't do anything, call `StyleStack#pop` a
 
 ## Step 2.) Registering your TextFormatter
 
-All you need to do now is register your TextFormatter by calling `ModopediaApi#registerTextFormatter` during mod initialisation.
+All you need to do now is register your TextFormatter by calling `TextFormattingRegistry#registerTextFormatter` during. This should be done from the **Client Entrypoint** of your mod.
 ```java
-ModopediaApi.get().registerTextFormatter(new CommandFormatter());
+TextFormattingRegistry.get().registerTextFormatter(new CommandFormatter());
 ```

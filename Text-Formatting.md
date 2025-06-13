@@ -26,6 +26,8 @@ This will be displayed as "This text has **bold** inside it".
 * **`$(/t)`** - Stop current hover event (tooltip)
 * **`$(f:font)`** - Font, where `font` is a ResourceLocation
 * **`$(/f)`** - Revert back to default font
+* **`$(cl:mycategory)`** - Link to the specified category
+* **`$(el:myentry)`** - Link to the specified entry
 * **`$()`** - Clear all formatting
 
 ## Example Formatted Paragraph

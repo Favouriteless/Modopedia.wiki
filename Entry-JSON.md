@@ -30,6 +30,7 @@ The only required field for a Page object is `components`. This will be an array
 {
   "title": "Fishing",
   "icon": { "id": "minecraft:fishing_rod", "count": 1 }
+  "assigned_items": [ "minecraft:fishing_rod" ]
   "pages": [
     {
       "components": [

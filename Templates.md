@@ -61,11 +61,15 @@ By default, variables only support primitives and a select few codecs provided b
 * Float
 * Double
 * Boolean
-* Multiblock
-* StateMatcher
 * ResourceLocation (single, array or list)
 * CompoundTag (single, array or list)
 * ItemStack (single, array or list)
+* ItemStack list list (Modopedia has it's own codec for this, inner lists can be a tag key)
+* Multiblock
+* StateMatcher
+* Justify
+* CompoundTag
+* BlockState (string format)
 * A Stream of any of the above. This will be an array in JSON.
 
 The API allows you to register new codecs as needed, just call `Variable#registerCodec` from your mod's initialiser.

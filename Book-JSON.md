@@ -13,7 +13,7 @@ ID                 | Type             | Required | Default                      
 ------------------ | ---------------- | -------- | --------------------------------------------- | --------------------------
 title              | String           | &check;  | -                                             | Title of the book, supports translation keys.
 subtitle           | String           | &cross;  | -                                             | Subtitle of the book, supports translation keys.
-type               | ResourceLocation | &cross;  | `modopedia:classic`                           | Type of book, this is further explained in [[Book Types]].
+type               | BooKType         | &cross;  | *                                             | Type of book, this is further explained in [[Book Types]]. It will default to the `modopedia:classic` type with no additional parameters.
 landing_text       | FString          | &cross;  | -                                             | Landing text displayed on the book's front page.
 texture            | ResourceLocation | &cross;  | `modopedia:default`                           | GUI texture for this book. This is explained further in [[Book Textures]]
 model              | ResourceLocation | &cross;  | `modopedia:item/modopedia_books/book_default` | Item model for this book. **These models must be placed in `models/item/modopedia_books` for Modopedia to load them for you**.
@@ -25,12 +25,12 @@ creative_tab       | ResourceLocation | &cross;  | -                            
 
 ## Example Book JSON
 
-```
+```json
 {
   "title": "Example Book",
   "subtitle": "Example Subtitle",
-  "landing_text": "$(b)Landing Text$() example!"
-  "type": "modopedia:pamphlet",
+  "landing_text": "$(b)Landing Text$() example!",
+  "type": { "id": "modopedia:pamphlet" },
   "texture": "mymod:custom_texture"
 }
 ```

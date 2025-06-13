@@ -28,7 +28,9 @@ This documentation expects you to have passing knowledge of a few prerequisites 
 
 <details>
 <summary>For mod developers</summary>
+
 * You'll need to be able to navigate the API yourself, this documentation outlines the basic installation process and features available, but all the details will be in the JavaDocs on the API classes.
+
 </details>
 
 ### Data Types

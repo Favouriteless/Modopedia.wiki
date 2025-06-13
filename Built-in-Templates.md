@@ -99,26 +99,12 @@ offset_x      | Float            | &cross;  | 0       | X viewing offset of the 
 offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
 offset_z      | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
 
-## Shaped Recipe (`modopedia:shaped_recipe`)
+## Shaped Recipe (`modopedia:crafting_table_recipe`)
 
-Contains the inputs and outputs of a shaped crafting recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it.
+Contains the inputs and outputs of a shaped or shapeless crafting recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it.
 
 <p align="center">
   <img src="images/templates/shaped_recipe.png" alt="Shaped recipe template"/>
-</p>
-
-### JSON Schema
-
-ID     | Type             | Required | Default | Description                          
------- | ---------------- | -------- | ------- | --------------------------
-recipe | ResourceLocation | &check;  | -       | The ID of the recipe to be displayed.
-
-## Shapeless Recipe (`modopedia:shapeless_recipe`)
-
-Contains the inputs and outputs of a shapeless crafting recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it.
-
-<p align="center">
-  <img src="images/templates/shapeless_recipe.png" alt="Shapeless recipe template"/>
 </p>
 
 ### JSON Schema
