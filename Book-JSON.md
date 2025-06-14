@@ -22,6 +22,8 @@ text_colour        | HString          | &cross;  | "000000"                     
 header_colour      | HString          | &cross;  | "000000"                                      | Default colour for headers in this book.
 line_width         | Integer          | &cross;  | 100                                           | Default line width for formatted text in this book.
 creative_tab       | ResourceLocation | &cross;  | -                                             | Creative tab this book should be added to.
+open_sound         | ResourceLocation | &cross;  | -                                             | Sound played when opening this book.
+flip_sound         | ResourceLocation | &cross;  | -                                             | Sound played when turning pages in this book.
 
 ## Example Book JSON
 
