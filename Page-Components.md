@@ -90,6 +90,16 @@ width    | Integer          | &cross;  | 100     | Width of the viewing window.
 height   | Integer          | &cross;  | 100     | Height of the viewing window.
 offset_y | Float            | &cross;  | 0       | Y viewing offset of the entity.
 
+### Item Showcase (`modopedia:showcase`)
+Renders a large item on the page in 3D. Multiple items or a tag can be used to cycle between items.
+
+ID       | Type             | Required | Default | Description                          
+-------- | ---------------- | -------- | ------- | --------------------------
+items    | ItemStack[]      | &check;  | -       | Items to be rendered.
+width    | Integer          | &cross;  | 100     | Width of the viewing window.
+height   | Integer          | &cross;  | 100     | Height of the viewing window.
+scale    | Float            | &cross;  | 1       | Scale of the item
+
 ### Large Frame (`modopedia:large_frame`)
 Renders a large frame on the page. This is taken from the [[Book Textures]].
 
