@@ -2,7 +2,12 @@
   <img src="https://i.imgur.com/Tuhw57k.png" alt="Modopedia Banner"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/discord/925204287540322314?logo=Discord&logoColor=white&label=Discord&color=peru" alt="Discord Shields.io"/>
+    <a href="https://discord.gg/UkVgJ9nb5y">
+        <img src="https://img.shields.io/discord/925204287540322314?logo=Discord&logoColor=white&label=Discord&color=peru" alt="Discord Shields.io"/>
+    </a>
+    <a href="https://ko-fi.com/favouriteless">
+        <img src="https://img.shields.io/badge/Ko--Fi-Donate-peru?style=flat&logo=kofi&logoColor=white" alt="Ko-Fi Shields.io">
+    </a>
 </p>
 
 Modopedia is a data-driven guidebook and in-game documentation mod for Minecraft available on Neoforge and Fabric. It 
