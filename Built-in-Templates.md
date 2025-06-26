@@ -1,6 +1,6 @@
 Modopedia provides a variety of built-in templates for common things, but you're still expected to use these to create your own to aid writing your books. The JSON schema of all available templates and what they look like can be found on this page.
 
-## Headered Text (`modopedia:headered_text`)
+## Headered Text (`modopedia:page/headered_text`)
 
 Contains a body of formatted text with a header and separator. The text will automatically align itself underneath the separator.
 
@@ -99,7 +99,7 @@ offset_x      | Float            | &cross;  | 0       | X viewing offset of the 
 offset_y      | Float            | &cross;  | 0       | Y viewing offset of the multiblock.
 offset_z      | Float            | &cross;  | 0       | Z viewing offset of the multiblock.
 
-## Shaped Recipe (`modopedia:crafting_table_recipe`)
+## Shaped Recipe (`modopedia:recipe/crafting`)
 
 Contains the inputs and outputs of a shaped or shapeless crafting recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it.
 
@@ -113,7 +113,7 @@ ID     | Type             | Required | Default | Description
 ------ | ---------------- | -------- | ------- | --------------------------
 recipe | ResourceLocation | &check;  | -       | The ID of the recipe to be displayed.
 
-## Smelting, Blasting and Smoking Recipes (`modopedia:smelting_recipe`, `modopedia:blasting_recipe`, `modopedia:smoking_recipe`)
+## Smelting, Blasting and Smoking Recipes (`modopedia:recipe/cooking`)
 
 Contains the inputs and outputs of a cooking recipe. All frames should automatically adjust their positions to fit. Hovering over the arrow should display a tooltip with the type of recipe on it. Each of these three templates are interchangable, the only difference is the translation key used for the hover text.
 
